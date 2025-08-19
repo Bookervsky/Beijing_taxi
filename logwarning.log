@@ -1,0 +1,11 @@
+08/15/2025 03:30:52 PM INFO Taxi_trajectory - prepare_data: Orders with two passengers generated successfully, 6275 two passengers orders in total
+08/15/2025 03:30:52 PM INFO Taxi_trajectory - prepare_data: Orders with one passenger generated successfully, 18073 one passenger orders in total
+08/15/2025 03:30:52 PM INFO Taxi_trajectory - prepare_data: All orders well prepared, 24348 orders in total
+08/15/2025 03:30:52 PM INFO Taxi_trajectory - generate_potential_trajectory: Starting to generate potential trajectories for every order
+08/15/2025 03:30:52 PM INFO Taxi_trajectory - generate_potential_trajectory: Starting Generating taxi order trajectories spatial rules
+08/15/2025 03:30:52 PM INFO Taxi_trajectory - generate_potential_trajectory: Starting Generating taxi order trajectories temporal rules
+08/15/2025 03:30:59 PM INFO Taxi_trajectory - generate_potential_trajectory: Potential trajectory next orders generated successfully
+08/15/2025 03:30:59 PM INFO Taxi_trajectory - generate_trajactories_for_all_orders: Assigning trajectories to taxis
+08/15/2025 03:31:12 PM INFO Taxi_trajectory - post_process_trajectories: Post-processing Trajectories
+08/15/2025 03:31:12 PM INFO Taxi_trajectory - run_workflow: Saving taxi trajectories to CSV and Excel files
+08/15/2025 03:31:12 PM INFO Taxi_trajectory - run_workflow: Run workflow completed successfully
